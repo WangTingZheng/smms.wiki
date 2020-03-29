@@ -1,5 +1,10 @@
-## Basic
-
-## User
-### Get Token - Get API-Token
-### Get Profile - Get User Profile
+- [基础准备](./Basic.md)
+  - 安装
+  - 配置
+- [用户相关](./Usage.md)
+  - 获取用户信息
+  - 获取用户token
+- [图片相关](./Image.md)
+  - 上传图片
+  - 根据IP获取临时历史
+  - 获取上传历史
