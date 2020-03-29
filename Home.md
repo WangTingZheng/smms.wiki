@@ -13,4 +13,4 @@
 
 ### Javadoc
 
-[点击此处](https://wangtingzheng.github.io/docs/javadoc/smms/index.html))
+[点击此处](https://wangtingzheng.github.io/docs/javadoc/smms/index.html)
