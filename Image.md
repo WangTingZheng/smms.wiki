@@ -1,6 +1,11 @@
 # 图片相关
+在执行具体的动作之前，你需要先新建一个用户对象，具体的方法请参考[基础](./Basic)页面，有了对象之后，您需要新建一个图片api对象并且传入账户对象来执行具体的操作：
 
-使用`Image.functionName()`的方式来调用，这个函数将会返回一个JSON格式的response
+```java
+Account account = new Account(); //具体的实现看基础页面
+ImageApi imageApi = new ImageApi(account);
+```
+使用`imageApi.functionName()`的方式来调用，这个函数将会返回一个JSON格式的response
 
 ## 上传图片
 
