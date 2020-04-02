@@ -13,7 +13,7 @@ UserApi userApi = new UserApi(account);
 ### 调用函数
 
 ```java
-public static JSONObject getProfile()
+public  JSONObject getProfile()
 ```
 
 ### Success 200
@@ -63,7 +63,7 @@ public static JSONObject getProfile()
 ### 调用函数
 
 ```java
-User.getToken()
+public JSONObject getToken()
 ```
 
 ### Success 200

@@ -12,7 +12,7 @@ ImageApi imageApi = new ImageApi(account);
 ### 调用函数
 
 ```java
-public static JSONObject upload(String path)
+public JSONObject upload(String path)
 ```
 
 ### Success 200
@@ -64,7 +64,7 @@ public static JSONObject upload(String path)
 ### 使用函数
 
 ```Java
-public static JSONObject temporaryHistory()
+public JSONObject temporaryHistory()
 ```
 
 ### Success 200
@@ -115,7 +115,7 @@ public static JSONObject temporaryHistory()
 ### 调用函数
 
 ```java
-public static JSONObject uploadHistory()
+public JSONObject uploadHistory()
 ```
 
 ### Success 200
