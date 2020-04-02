@@ -16,6 +16,15 @@
 mvn install
 ```
 
+如果遇到打包Artifacts后无法找到本包的情况,请前往：
+```
+File->Project Sturcture->Artifacts->Output layout->Add->Extracted Directory
+```
+从Extracted Directory选择：
+```
+C:/users/username/.m2/repository/com/wangtingzheng/api/smms/特定的版本
+```
+
 ## 配置用户信息
 您需要配置您的SMMS信息以便程序能够与SMMS的服务器发生互动，到目前为止，本项目支持三种配置方法，1.0.3以前的版本只支持第一种配置方法
 1. 在用户根目录添加json配置文件；
